@@ -4,13 +4,13 @@ let heartRate = 85;
 let oxygenLevel = 82;
 let priority = "";
 
-if (oxygenLevel < 90) {
+if (oxygenLevel < 100) {
     if (bodyTemperature > 0 && heartRate > 0) {
         priority = "Emergency";
         console.log("Priority: " + priority);
         console.log("Immediate Treatment Required");
     } else {
-        console.log("Invalid Input");
+        console.log("person is dead");
     }
 } else {
     if (bodyTemperature > 100 || heartRate > 100) {

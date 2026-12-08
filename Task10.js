@@ -1,4 +1,4 @@
-let purchaseAmount = 30000;
+let purchaseAmount = 3000;
 let customerType = "Premium";
 let member = true;
 let discount ;
@@ -10,7 +10,7 @@ if (purchaseAmount > 50000) {
         discount = 10;
     } else {
         if (purchaseAmount > 10000) {
-            discount = 5;
+            discount = 5;                                       
         } else {
             discount = 0;
         }
@@ -21,6 +21,9 @@ if (customerType == "Premium") {
     if (member == true) {
         discount = discount + 5;
     }
+}
+else {
+    console.log("Invalid Customer Type");
 }
 
 let discountAmount = purchaseAmount * discount / 100;
